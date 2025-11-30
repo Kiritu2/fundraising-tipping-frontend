@@ -1,7 +1,7 @@
-
 <script setup>
 import { RouterView } from 'vue-router'
 import NavBar from './components/Navbar.vue' // import the NavBar
+import Footer from './components/Footer.vue'
 </script>
 
 
@@ -11,5 +11,6 @@ import NavBar from './components/Navbar.vue' // import the NavBar
    <v-main>
      <RouterView />   
    </v-main>
+   <Footer/>
  </v-app>
 </template>

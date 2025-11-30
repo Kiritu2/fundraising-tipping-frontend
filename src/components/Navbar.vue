@@ -1,18 +1,30 @@
 <template>
-   <v-app-bar color = "cyan-darken-3">
-      <v-app-bar-title>fundraising-tipping-frontend</v-app-bar-title>
-      <v-btn to="/"> Home</v-btn>
-      <v-btn to="/products"> Products</v-btn>
-      <v-btn v-if="isLoggedIn" to="/orders"> My Orders</v-btn>
-      <v-btn v-if="isLoggedIn && isAdmin" to="/admin"> Admin</v-btn>
-      <v-btn v-if="!isLoggedIn" to="/login"> Login</v-btn>
-      <v-btn v-else to="/profile"> Profile</v-btn>
-   </v-app-bar>
+  <v-app-bar color="white" flat app>
+    <v-row class="w-100" align="center" justify="space-between">
+      <v-col cols="2" class="d-flex align-center">
+        <v-toolbar-title class="font-weight-bold text-teal-darken-2 text-h5">Kiritu</v-toolbar-title>
+      </v-col>
+      <v-col cols="6" class="d-flex justify-center">
+        <v-btn text to="/">Home</v-btn>
+        <v-btn text to="/fundraiser">Fundraising</v-btn>
+        <v-btn text to="/tip/id">Tipping</v-btn>
+      </v-col>
+      <v-col cols="2" class="d-flex justify-end">
+        <v-btn color="red" class="font-weight-bold" to="/signUp">Sign Up</v-btn>
+      </v-col>
+    </v-row>
+  </v-app-bar>
 </template>
 
 <script setup>
-
-const isLoggedIn = localStorage.getItem("isLoggedIn");
-const isAdmin = localStorage.getItem("isAdmin");
-
 </script>
+
+<style scoped>
+.v-app-bar {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.v-btn {
+  text-transform: none;
+  font-size: 1rem;
+}
+</style>
